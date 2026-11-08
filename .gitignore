@@ -1,0 +1,47 @@
+# macOS & OS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+Desktop.ini
+
+# Node.js & JavaScript caches
+node_modules/
+.npm/
+.pnpm-debug.log*
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.eslintcache
+.prettiercache
+.stylelintcache
+.tsbuildinfo
+*.tsbuildinfo
+
+# Test, coverage & runtime caches
+coverage/
+.nyc_output/
+.cache/
+.parcel-cache/
+.turbo/
+.vite/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editor & IDE directories
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Temporary files & local audit locks/artifacts
+*.tmp
+*.temp
+*.log
+.host-lock/
+
