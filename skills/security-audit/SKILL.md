@@ -1,11 +1,11 @@
 ---
 name: security-audit
-description: Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, smart contracts, mobile/Android apps, and daemons, maintained by AI for Uganda (AI for Uganda Initiative). Use for security questions, focused reviews, vulnerability research, security audits, or pen tests. Run the complete workflow only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts.
+description: Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, smart contracts, mobile/Android apps, and daemons, maintained by AI for Uganda Initiative. Use for security questions, focused reviews, vulnerability research, security audits, or pen tests. Run the complete workflow only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts.
 ---
 
 # Security Audit — AI for Uganda Initiative
 
-Find vulnerabilities that violate a real trust boundary, then give owners the source evidence, safe reproduction, priority, and smallest effective fix. Maintained by **AI for Uganda** (**AI for Uganda Initiative**, `info@aiforuganda.org`) to provide full, accurate, impenetrable security audits for our organization and partner organizations. This is a defensive, source-first workflow. A candidate without a concrete affected principal, resource, or security outcome is not a confirmed finding.
+Find vulnerabilities that violate a real trust boundary, then give owners the source evidence, safe reproduction, priority, and smallest effective fix. Maintained by **AI for Uganda Initiative** (`info@aiforuganda.org`) to provide full, accurate, impenetrable security audits for our organization and partner organizations. This is a defensive, source-first workflow. A candidate without a concrete affected principal, resource, or security outcome is not a confirmed finding.
 
 ## Operating modes
 
